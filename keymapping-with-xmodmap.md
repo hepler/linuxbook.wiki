@@ -10,4 +10,4 @@ Chromebooks have a "search" super key in place of a caps lock key. I prefer to u
     xmodmap -e "add Mod4 = Super_L"
 
 
-Modified from: https://bbs.archlinux.org/viewtopic.php?id=147823 and https://www.reddit.com/r/GalliumOS/comments/3w2v4y/
+Modified from: https://bbs.archlinux.org/viewtopic.php?id=147823 and https://www.reddit.com/r/GalliumOS/comments/3w2v4y/ and http://askubuntu.com/questions/137172
