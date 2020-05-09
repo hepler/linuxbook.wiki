@@ -24,6 +24,12 @@ GOLD="\[\e[0;33m\]"
 # other gold: \[\e[33;1m\]
 YELLOW="\[\e[1;93m\]"
 
+parse_git_branch() {
+  git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
+}
+
 # bolds username yellow, directory path in normal yellow
 export PS1="$YELLOW\u$GOLD[\w]$BLUE\$(parse_git_branch) $DEFAULT\$ "
 ```
+
+git branch parsing from [here](https://gist.github.com/joseluisq/1e96c54fa4e1e5647940)
