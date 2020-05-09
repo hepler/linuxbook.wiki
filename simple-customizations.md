@@ -8,7 +8,7 @@ set-option -g prefix C-a
 bind-key C-a send-prefix
  
 # better pane splitting
-bind \ split-window -h
+bind \\ split-window -h
 bind - split-window -v
 unbind '"'
 unbind %
@@ -33,3 +33,7 @@ export PS1="$YELLOW\u$GOLD[\w]$BLUE\$(parse_git_branch) $DEFAULT\$ "
 ```
 
 git branch parsing from [here](https://gist.github.com/joseluisq/1e96c54fa4e1e5647940)
+
+# basic vimrc
+
+[here](https://gist.github.com/simonista/8703722)
