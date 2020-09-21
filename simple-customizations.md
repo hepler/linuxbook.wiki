@@ -12,6 +12,10 @@ bind \\ split-window -h
 bind - split-window -v
 unbind '"'
 unbind %
+
+# active pane highlighting
+set -g window-style bg=colour232,fg=colour244
+set -g window-active-style bg=colour234,fg=colour254
 ```
 
 
